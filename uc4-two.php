@@ -1,1 +1,0 @@
-<?php echo '<h1>UC4 walk two</h1>'; ?>
