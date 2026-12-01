@@ -27,4 +27,4 @@ zerops:
       healthCheck:
         httpGet:
           port: 3000
-          path: /healthz
+          path: /
