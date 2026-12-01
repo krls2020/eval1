@@ -1,5 +1,12 @@
 {
   "version": 1,
   "previewPortBase": 4000,
-  "servers": []
+  "servers": [
+    {
+      "name": "app",
+      "port": 3000,
+      "command": "node index.js",
+      "healthPath": "/healthz"
+    }
+  ]
 }

@@ -20,4 +20,11 @@ zerops:
       deployFiles: ./
     run:
       base: ubuntu/nodejs@22
-      start: zsc noop --silent
+      start: node index.js
+      ports:
+        - port: 3000
+          httpSupport: true
+      healthCheck:
+        httpGet:
+          port: 3000
+          path: /healthz
