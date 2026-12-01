@@ -3,10 +3,10 @@
   "previewPortBase": 4000,
   "servers": [
     {
-      "name": "web",
-      "port": 8080,
-      "command": "php -S 0.0.0.0:8080 -t .",
-      "preview": true
+      "name": "app",
+      "port": 3000,
+      "command": "node index.js",
+      "healthPath": "/healthz"
     }
   ]
 }

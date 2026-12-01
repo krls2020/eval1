@@ -1,9 +1,9 @@
 zerops:
   - setup: apppool
     build:
-      base: ubuntu/php@8.5
+      base: ubuntu/nodejs@22
     run:
-      base: ubuntu/php-apache@8.5
+      base: ubuntu/nodejs@22
       ports:
         - port: 4001
           httpSupport: true
@@ -16,7 +16,15 @@ zerops:
       start: zcp-devsup run
   - setup: app
     build:
-      base: ubuntu/php@8.5
+      base: ubuntu/nodejs@22
       deployFiles: ./
     run:
-      base: ubuntu/php-apache@8.5
+      base: ubuntu/nodejs@22
+      start: node index.js
+      ports:
+        - port: 3000
+          httpSupport: true
+      healthCheck:
+        httpGet:
+          port: 3000
+          path: /healthz
