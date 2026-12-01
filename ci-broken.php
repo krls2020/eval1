@@ -1,1 +1,1 @@
-<?php echo 'w3' echo;
+<?php echo 'w3';
