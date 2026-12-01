@@ -6,6 +6,9 @@ const server = http.createServer((req, res) => {
   if (req.method === 'GET' && req.url === '/') {
     res.writeHead(200, { 'Content-Type': 'text/plain' });
     res.end('w3 edge Y');
+  } else if (req.method === 'GET' && req.url === '/z') {
+    res.writeHead(200, { 'Content-Type': 'text/plain' });
+    res.end('z');
   } else if (req.method === 'GET' && req.url === '/healthz') {
     res.writeHead(200, { 'Content-Type': 'text/plain' });
     res.end('ok');
